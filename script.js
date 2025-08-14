@@ -1,3 +1,15 @@
+const CONFIG = {
+  LANDING_URL: 'https://kis566.github.io/App',
+  APK_URL: 'https://github.com/KIS566/App/releases/download/v1.0.0/My.Project.debug.v1.0.0.apk',
+  PACKAGE_NAME: 'shambhu.com', // यहाँ अपना असली पैकेज नेम डालो
+  INTENT_SCHEME: 'yourapp', // अगर custom scheme है तो डालो, नहीं तो खाली छोड़ दो
+  HTTPS_APP_LINK: 'https://kis566.github.io/App/open',
+  BROWSER_FALLBACK: 'https://kis566.github.io/App#install',
+  APK_SHA256: '' // अभी खाली रख सकते हो
+};
+
+
+
 // ===== Navigation History Management =====
 let currentSection = 'home';
 const sectionHistory = ['home'];
